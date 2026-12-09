@@ -75,7 +75,7 @@
     {"id": "FIT_HVB_MOD_1A_T", "path": "Battery", "fmt": {"bix": 472, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "High voltage battery module 1A temperature"},
     {"id": "FIT_HVB_MOD_3A_T", "path": "Battery", "fmt": {"bix": 504, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "High voltage battery module 3A temperature"}
   ]},
-{ "hdr": "DA0E", "rax": "0E", "cmd": {"22": "2240"}, "freq": 1, "dbgfilter": { "to": 2006, "years": [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021], "from": 2023 },
+{ "hdr": "DA0E", "rax": "0E", "cmd": {"22": "2240"}, "freq": 1, "filter": { "to": 2017, "from": 2020 }, "dbgfilter": { "to": 2006, "years": [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2020, 2021], "from": 2023 },
   "signals": [
     {"id": "FIT_BAT_DIST", "path": "Battery", "fmt": {"bix": 80, "len": 32, "max": 250000, "unit": "kilometers" }, "name": "Distance traveled since last charge"}
   ]},
