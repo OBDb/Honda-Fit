@@ -1,4 +1,4 @@
-command_id: DA0E.0E.222240
+command_id: DA0E.0E.222240|f=2020-;-2017
 test_cases:
 - expected_values:
     FIT_BAT_DIST: 0
