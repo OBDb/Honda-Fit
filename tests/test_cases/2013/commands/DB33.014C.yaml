@@ -1,0 +1,5 @@
+command_id: DB33.014C
+test_cases:
+- expected_values:
+    TAC_PCT: 5.88235
+  response: 18DAF10E03414C0F55555555

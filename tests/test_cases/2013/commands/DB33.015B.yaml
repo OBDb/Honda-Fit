@@ -1,0 +1,36 @@
+command_id: DB33.015B
+test_cases:
+- expected_values:
+    BAT_SOC: 26.27451
+  response: |-
+    18DAF10503415B4355555555
+    18DAF10E03415B4355555555
+- expected_values:
+    BAT_SOC: 28.23529
+  response: 18DAF10503415B4855555555
+- expected_values:
+    BAT_SOC: 37.2549
+  response: |-
+    18DAF10503415B5F55555555
+    18DAF10E03415B5F55555555
+- expected_values:
+    BAT_SOC: 56.47059
+  response: 18DAF10503415B9055555555
+- expected_values:
+    BAT_SOC: 23.52941
+  response: 18DAF10E03415B3C55555555
+- expected_values:
+    BAT_SOC: 26.27451
+  response: |-
+    18DAF10E03415B4355555555
+    18DAF10503415B4355555555
+- expected_values:
+    BAT_SOC: 31.37255
+  response: |-
+    18DAF10E03415B5055555555
+    18DAF10503415B5055555555
+- expected_values:
+    BAT_SOC: 51.76471
+  response: |-
+    18DAF10E03415B8455555555
+    18DAF10503415B8455555555

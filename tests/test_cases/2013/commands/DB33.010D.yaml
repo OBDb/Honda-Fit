@@ -2,6 +2,22 @@ command_id: DB33.010D
 test_cases:
 - expected_values:
     VSS: 0
+  response: 18DAF10503410D0055555555
+- expected_values:
+    VSS: 0
+  response: |-
+    18DAF10503410D0055555555
+    18DAF10E03410D0055555555
+- expected_values:
+    VSS: 0
+  response: 18DAF10E03410D0055555555
+- expected_values:
+    VSS: 0
+  response: |-
+    18DAF10E03410D0055555555
+    18DAF10503410D0055555555
+- expected_values:
+    VSS: 0
   response: 18DAF11103410D00
 - expected_values:
     VSS: 0
