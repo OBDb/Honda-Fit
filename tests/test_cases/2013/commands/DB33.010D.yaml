@@ -9,6 +9,19 @@ test_cases:
     18DAF10503410D0055555555
     18DAF10E03410D0055555555
 - expected_values:
+    VSS: 34
+  response: |-
+    18DAF10503410D2255555555
+    18DAF10E03410D2255555555
+- expected_values:
+    VSS: 37
+  response: 18DAF10503410D2555555555
+- expected_values:
+    VSS: 40
+  response: |-
+    18DAF10503410D2855555555
+    18DAF10E03410D2855555555
+- expected_values:
     VSS: 0
   response: 18DAF10E03410D0055555555
 - expected_values:
@@ -16,6 +29,11 @@ test_cases:
   response: |-
     18DAF10E03410D0055555555
     18DAF10503410D0055555555
+- expected_values:
+    VSS: 14
+  response: |-
+    18DAF10E03410D0E55555555
+    18DAF10503410D0E55555555
 - expected_values:
     VSS: 0
   response: 18DAF11103410D00
