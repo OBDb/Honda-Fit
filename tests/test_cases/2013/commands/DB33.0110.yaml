@@ -4,11 +4,11 @@ test_cases:
     MAF: 0.28
   response: 18DAF10E044110001C555555
 - expected_values:
+    MAF: 2.65
+  response: 18DAF10E0441100109555555
+- expected_values:
     MAF: 5.1
   response: 18DAF10E04411001FE555555
-- expected_values:
-    MAF: 5.29
-  response: 18DAF10E0441100211555555
 - expected_values:
     MAF: 17.63
   response: 18DAF10E04411006E3555555
