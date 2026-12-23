@@ -11,7 +11,7 @@ test_cases:
 - expected_values:
     LOAD_PCT: 18.43137
   response: |-
-    18DAF1050341042F55555555
+    18DAF1050341042E55555555
     18DAF10E0341042F55555555
 - expected_values:
     LOAD_PCT: 74.90196
