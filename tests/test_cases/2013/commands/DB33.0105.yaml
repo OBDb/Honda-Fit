@@ -1,13 +1,18 @@
 command_id: DB33.0105
 test_cases:
 - expected_values:
-    ECT: 58
-  response: 18DAF1050341056255555555
-- expected_values:
-    ECT: 60
+    ECT: 55
   response: |-
-    18DAF1050341056455555555
-    18DAF10E0341056455555555
+    18DAF1050341055F55555555
+    18DAF10E0341055F55555555
+- expected_values:
+    ECT: 56
+  response: 18DAF1050341056055555555
+- expected_values:
+    ECT: 56
+  response: |-
+    18DAF1050341056055555555
+    18DAF10E0341056055555555
 - expected_values:
     ECT: 73
   response: |-
@@ -24,11 +29,6 @@ test_cases:
 - expected_values:
     ECT: 58
   response: 18DAF10E0341056255555555
-- expected_values:
-    ECT: 71
-  response: |-
-    18DAF10E0341056F55555555
-    18DAF1050341056F55555555
 - expected_values:
     ECT: 82
   response: |-
